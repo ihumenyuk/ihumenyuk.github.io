@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work — Iryna Humenyuk</title>
+<meta name="description" content="Selected reporting by Iryna Humenyuk for Mission Local.">
+
+<style>
+  /* A single column of photos pinned to the left edge. Hovering a photo
+     swaps it for its caption: headline, publication and date, credit. */
+  :root{
+    --col:325px;
+    --tile-w:368px;
+    --tile-h:208px;
+    --ink:#000;
+  }
+
+  *{box-sizing:border-box}
+
+  html,body{margin:0;background:#fff;color:var(--ink)}
+
+  body{
+    font-family:"Univers Next Pro","Univers LT Std","Univers","Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-weight:700;
+    font-size:13px;
+    line-height:14px;
+    letter-spacing:0.03em;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  a{color:inherit;text-decoration:none}
+
+  .bar{
+    width:var(--col);
+    max-width:calc(100% - 40px);
+    margin:0 auto;
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    text-transform:uppercase;
+  }
+  header.bar{padding-top:10px}
+  .bar a:hover,.bar a:focus-visible,.bar a[aria-current="page"]{font-style:italic}
+
+  .stack{
+    position:absolute;
+    top:10px;
+    left:10px;
+    width:var(--tile-w);
+    margin:0;
+    padding:0 0 10px;
+    list-style:none;
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+  }
+
+  .tile{
+    position:relative;
+    display:block;
+    width:100%;
+    height:var(--tile-h);
+    background:#fff;
+  }
+
+  .tile img{
+    display:block;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+  }
+
+  .tile .cap{
+    position:absolute;
+    inset:0;
+    padding:1px 0 0;
+    visibility:hidden;
+  }
+  .tile .cap span{display:block}
+  .tile .cap .title{text-transform:uppercase}
+
+  .tile:focus-visible img{visibility:hidden}
+  .tile:focus-visible .cap{visibility:visible}
+  /* only where there's a real pointer: on touch screens a tap would
+     leave the caption stuck in place of the photo */
+  @media (hover:hover){
+    .tile:hover img{visibility:hidden}
+    .tile:hover .cap{visibility:visible}
+  }
+  .tile:focus-visible{outline:none}
+
+  /* narrow screens: nav on top, photos full width beneath it */
+  @media (max-width:820px){
+    .stack{
+      position:static;
+      width:auto;
+      margin:40px 10px 0;
+    }
+    .tile{height:auto;aspect-ratio:368/208}
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a href="index.html">Iryna Humenyuk</a>
+  <a href="works.html" aria-current="page">Work</a>
+  <a href="about.html">About</a>
+</header>
+
+<ul class="stack">
+  <li>
+    <a class="tile" href="https://missionlocal.org/2026/06/san-francisco-dog-data-labradors-chihuahuas/" target="_blank" rel="noopener">
+      <img src="images/ml-dogs.jpg" alt="A dog at the Golden Gate Dog Park" width="800" height="533">
+      <span class="cap"><span class="title">Labs to the west? Chihuahuas to the east? Not so fast.</span><span>Mission Local, June 2026</span><span>Photo: Zoe Malen</span></span>
+    </a>
+  </li>
+  <li>
+    <a class="tile" href="https://missionlocal.org/2026/05/explore-san-francisco-2025-2026-budget/" target="_blank" rel="noopener">
+      <img src="images/ml-budget.jpg" alt="Illustration for a guide to San Francisco's budget" width="800" height="600">
+      <span class="cap"><span class="title">S.F. budget cuts are coming. Here’s our guide to the city’s $16 billion books.</span><span>Mission Local, May 2026</span><span>Illustration: Iryna Humenyuk</span></span>
+    </a>
+  </li>
+  <li>
+    <a class="tile" href="https://missionlocal.org/2026/05/sf-sunset-chinese-groceries-grand-opening-signs/" target="_blank" rel="noopener">
+      <img src="images/ml-grand-opening.jpg" alt="A grand opening sign on a grocery store in the Sunset District" width="800" height="533">
+      <span class="cap"><span class="title">For Chinese groceries in the Sunset, ‘grand opening’ signs endure for years</span><span>Mission Local, May 2026</span><span>Photo: Zoe Malen</span></span>
+    </a>
+  </li>
+  <li>
+    <a class="tile" href="https://missionlocal.org/2026/04/sf-noticing-folk-foundation-free-groceries/" target="_blank" rel="noopener">
+      <img src="images/ml-free-groceries.jpg" alt="Cashiers at the Casa Lucaz grocery store in the Excelsior District" width="800" height="533">
+      <span class="cap"><span class="title">This S.F. nonprofit is paying for groceries, no questions asked</span><span>Mission Local, April 2026</span><span>Photo: Zoe Malen</span></span>
+    </a>
+  </li>
+  <li>
+    <a class="tile" href="https://missionlocal.org/2026/04/sf-nigel-poor-prison-life-podcast-toni-rembe/" target="_blank" rel="noopener">
+      <img src="images/ml-nigel-poor.jpg" alt="The artist Nigel Poor in her Hunters Point studio" width="800" height="604">
+      <span class="cap"><span class="title">People We Meet: Nigel Poor’s prison-life podcast is coming to S.F.</span><span>Mission Local, April 2026</span><span>Photo: Iryna Humenyuk</span></span>
+    </a>
+  </li>
+  <li>
+    <a class="tile" href="https://missionlocal.org/2026/04/dolores-park-easter-sunday-hunky-jesus-25th-sisters-perpetual-indulgence/" target="_blank" rel="noopener">
+      <img src="images/ml-hunky-jesus.jpg" alt="The winner of the 2026 Hunky Jesus contest in Dolores Park" width="800" height="600">
+      <span class="cap"><span class="title">30th Hunky Jesus is crowned in S.F., and the crowd goes wild</span><span>Mission Local, April 2026</span><span>Photo: Iryna Humenyuk</span></span>
+    </a>
+  </li>
+  <li>
+    <a class="tile" href="https://missionlocal.org/2026/03/people-we-meet-nory-sasaki-the-life-of-a-flower-is-short/" target="_blank" rel="noopener">
+      <img src="images/ml-nory-sasaki.jpg" alt="Nory Sasaki in his Excelsior workshop with carved floral arrangements" width="800" height="600">
+      <span class="cap"><span class="title">People We Meet: Nory Sasaki, ‘The life of a flower is short’</span><span>Mission Local, March 2026</span><span>Photo: Ian Tuttle</span></span>
+    </a>
+  </li>
+</ul>
+
+</body>
+</html>
