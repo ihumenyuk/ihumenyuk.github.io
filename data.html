@@ -9,7 +9,8 @@
 <style>
   /* A single column of photos pinned to the left edge. Hovering a photo
      swaps it for its caption: headline, publication and date, tools.
-     Unlike the Work page, the tiles sit flush with no gap. */
+     Unlike the Work page, the tiles sit flush with no gap, and each
+     graphic is shown whole at its own height, never cropped. */
   :root{
     --col:325px;
     --tile-w:368px;
@@ -61,15 +62,13 @@
     position:relative;
     display:block;
     width:100%;
-    height:var(--tile-h);
     background:#fff;
   }
 
   .tile img{
     display:block;
     width:100%;
-    height:100%;
-    object-fit:cover;
+    height:auto;
   }
 
   .tile .cap{
@@ -98,7 +97,6 @@
       width:auto;
       margin:40px 10px 0;
     }
-    .tile{height:auto;aspect-ratio:368/208}
   }
 </style>
 </head>
