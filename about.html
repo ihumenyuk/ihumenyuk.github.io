@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — Iryna Humenyuk</title>
+<meta name="description" content="Iryna Humenyuk is a graduate of the Columbia Journalism School and the University of Waterloo School of Architecture.">
+
+<style>
+  /* One narrow, justified column of bold grotesque, centered on the page:
+     13px type on a 14px line, 0.03em tracking, hyphenated. Univers is used
+     where installed; Helvetica Neue Bold is the closest common stand-in. */
+  :root{
+    --col:325px;
+    --ink:#000;
+  }
+
+  *{box-sizing:border-box}
+
+  html,body{margin:0;background:#fff;color:var(--ink)}
+
+  body{
+    font-family:"Univers Next Pro","Univers LT Std","Univers","Helvetica Neue",Helvetica,Arial,sans-serif;
+    font-weight:700;
+    font-size:13px;
+    line-height:14px;
+    letter-spacing:0.03em;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+    min-height:100dvh;
+  }
+
+  a{color:inherit;text-decoration:none}
+  a:hover,a:focus-visible{font-style:italic}
+  a[aria-current="page"]{font-style:italic}
+
+  .bar{
+    width:var(--col);
+    max-width:calc(100% - 40px);
+    margin:0 auto;
+    display:flex;
+    justify-content:space-between;
+    gap:12px;
+    text-transform:uppercase;
+  }
+
+  header.bar{padding-top:10px}
+
+  footer.bar{
+    position:fixed;
+    left:0;right:0;bottom:0;
+    padding:8px 0 10px;
+    background:#fff;
+    justify-content:flex-end;
+    gap:24px;
+  }
+
+  main{
+    width:var(--col);
+    max-width:calc(100% - 40px);
+    margin:0 auto;
+    padding:128px 0 120px;
+  }
+
+  main p{
+    margin:0 0 1em;
+    font-weight:500;
+    text-align:justify;
+    hyphens:auto;
+    -webkit-hyphens:auto;
+  }
+
+  .name{text-transform:uppercase}
+  main p.lede{font-weight:700}
+
+  /* ---- MORE: a text link that drops the next layer open ---- */
+  .more-toggle{
+    font:inherit;
+    font-style:italic;
+    letter-spacing:inherit;
+    color:inherit;
+    background:none;
+    border:0;
+    padding:0;
+    margin:0;
+    cursor:pointer;
+    text-transform:uppercase;
+  }
+  .more-toggle:hover,
+  .more-toggle:focus-visible{
+    text-decoration:underline;
+    text-underline-offset:2px;
+    outline:none;
+  }
+  .more-toggle .caret{
+    display:inline-block;
+    transition:transform .25s ease;
+  }
+  .more-toggle[aria-expanded="true"] .caret{transform:rotate(90deg)}
+
+  .more{
+    display:grid;
+    grid-template-rows:0fr;
+    transition:grid-template-rows .45s ease;
+  }
+  .more.open{grid-template-rows:1fr}
+  .more > div{overflow:hidden}
+  .more-inner{padding-top:2em}
+
+  .more h2{
+    font:inherit;
+    font-weight:700;
+    margin:0;
+  }
+  .more h2 + p{margin-top:0}
+  .more a.story{
+    text-decoration:underline;
+    text-decoration-thickness:1px;
+    text-underline-offset:2px;
+  }
+  .more a.story:hover,
+  .more a.story:focus-visible{font-style:italic}
+  .more section + section{margin-top:2em}
+
+  @media (prefers-reduced-motion:reduce){
+    .more,.more-toggle .caret{transition:none}
+  }
+
+  @media (max-width:420px){
+    main{padding-top:72px}
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <a href="index.html">Iryna Humenyuk</a>
+  <a href="index.html#work">Work</a>
+  <a href="about.html" aria-current="page">About</a>
+</header>
+
+<main>
+  <p class="lede"><span class="name">Iryna Humenyuk</span> (M.S.) is a graduate of the Columbia Journalism School and the University of Waterloo School of Architecture. Her work lies at the intersection of data, visual communication, and storytelling.</p>
+
+  <p>By training, I am an architect. I solve problems by way of design thinking: I analyze, I research, I consolidate, I propose, I iterate, I repeat. I think across a variety of scales and systems to propose solutions. I have been trained in visual communication and graphic design, and I know the Adobe CC products well. I am proud of the architectural profession. I love design and believe in its power to shape our world.</p>
+
+  <p>But in something that might be called a heart, a soul, or a tickle in the fingers, I’ve always felt an itch to write, to share, to encourage, <em>to tell stories.</em> This drive led me to Columbia University, where I graduated with my Master of Science in Journalism.</p>
+  <button class="more-toggle" type="button" aria-expanded="false" aria-controls="more">More <span class="caret" aria-hidden="true">&gt;</span></button>
+
+  <div class="more" id="more">
+    <div>
+      <div class="more-inner">
+        <section>
+          <h2>Why storytelling?</h2>
+          <p>A Malaysian royal drinking away his recent divorce at a Kuala Lumpur bar; a woman who crosses the Atlantic—and suddenly stops sleeping; a Russian gangster, a Ukrainian draft dodger, and a corrupt Georgian coyote all step into the same hostel in Batumi.</p>
+          <p>Why? <em>How.</em></p>
+          <p>The characters that I have met along my travels fascinate me as much as learning their why. I have an overactive mind. I am endlessly curious. Being raised by Slavic parents, I’m not afraid to ask direct questions. Journalism is my why. It is as much a personal endeavor—the way I’ve made sense of the beauty and tragedy of my own life—as it’s my way of giving back to the world. Journalism is how I help others make sense of <em>their</em> world.</p>
+        </section>
+
+        <section>
+          <h2>Writing is also how I help others <em>realize</em> their dreams</h2>
+          <p>A $500 million RFP proposal is the first stepping stone to one day realize a multi-story university tower. A family of thought-pieces on a company blog is one of the first points of contact for establishing trust with your client. As a journalist, I’m also a <em>huge</em> numbers person—that’s the architect and data journalist in me—and I love knowing that my copy has generated meaningful leads for a company.</p>
+        </section>
+
+        <section>
+          <h2>Here are some of my favorite stories</h2>
+          <p>The <a class="story" href="https://columbianewsservice.com/2023/11/20/brooklyn-church-is-a-beacon-of-hope-for-immigrants-amid-new-yorks-migrant-surge/" target="_blank" rel="noopener">Brooklyn priest</a> with black-and-white hide sandals and bubblegum-pink suits. On the Venezuelans <a class="story" href="https://columbianewsservice.com/2023/11/06/venezuelan-migrants-have-hope-but-field-resentment-amidst-policy-changes/" target="_blank" rel="noopener">marching 3,400 miles</a> with crushed garlic in their shoes. The house that <a class="story" href="https://www.azuremagazine.com/article/the-house-that-rick-haldenby-built/" target="_blank" rel="noopener">Rick Haldenby built</a>. On <a class="story" href="https://www.archpaper.com/2024/09/main-priority-rebuilding-ukraine-designing-disability/" target="_blank" rel="noopener">democratizing Ukraine</a> through architecture. The <a class="story" href="https://www.uptownradio.org/post/pay-raises-exploit-loopholes-delivery-app-workers-report" target="_blank" rel="noopener">“pay raises”</a> behind the delivery-app economy. Who gets to close <a class="story" href="https://www.uptownradio.org/post/who-gets-to-close-the-gates" target="_blank" rel="noopener">Columbia University’s public gates</a>? On the collapse of the <a class="story" href="https://ihumenyuk.github.io/ai-us-jobs/" target="_blank" rel="noopener">white-collar workforce</a>. The <a class="story" href="https://ihumenyuk.github.io/extreme-heat-new-york/" target="_blank" rel="noopener">hottest day</a> in Central Park since 2012.</p>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="bar">
+  <a href="mailto:iryna.humenyuk@columbia.edu">Email</a>
+</footer>
+
+<script>
+(function(){
+  var btn = document.querySelector('.more-toggle');
+  var panel = document.getElementById('more');
+  panel.inert = true;
+  btn.addEventListener('click', function(){
+    var open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', open);
+    panel.classList.toggle('open', open);
+    panel.inert = !open;
+  });
+})();
+</script>
+
+</body>
+</html>
