@@ -44,6 +44,14 @@
   }
   header.bar{padding-top:10px}
   .bar a{white-space:nowrap}
+  /* centred like the About page, but never under the photo stack:
+     on narrower windows the nav slides right to clear it */
+  @media (min-width:821px){
+    header.bar{
+      margin-left:max(calc(50% - var(--col) / 2), calc(var(--tile-w) + 30px));
+      margin-right:0;
+    }
+  }
   .bar a:hover,.bar a:focus-visible,.bar a[aria-current="page"]{font-style:italic}
 
   .stack{
