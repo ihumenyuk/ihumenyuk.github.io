@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_tone-test.html
+
+Sitemap: https://ihumenyuk.github.io/sitemap.xml
